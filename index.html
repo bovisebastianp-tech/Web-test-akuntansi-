@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akunta · Laporan Keuangan INDF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><span class="logo">📊</span><div><h1>Akunta</h1><p>Laporan keuangan PT Indofood Sukses Makmur Tbk (INDF) · dalam miliar Rupiah</p></div></div>
+  <input id="q" placeholder="🔎 Cari kode akun (mis. 1101) atau nama (mis. persediaan)" autocomplete="off">
+</div></header>
+<main class="wrap">
+  <nav id="tabs">
+    <button data-t="ringkasan" class="on">Ringkasan</button>
+    <button data-t="neraca">Neraca</button>
+    <button data-t="laba">Laba Rugi</button>
+    <button data-t="akun">Daftar Akun</button>
+  </nav>
+  <div id="hasil"></div>
+  <section id="view"></section>
+  <p class="note">Data contoh: angka disederhanakan dan dibulatkan dari laporan keuangan konsolidasian INDF yang dipublikasikan, untuk keperluan belajar. Cocokkan dengan laporan resmi sebelum dipakai untuk analisis.</p>
+</main>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

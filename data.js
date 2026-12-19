@@ -1,0 +1,35 @@
+// DATA AKUN — kode akun = primary key. Satuan: miliar Rupiah. Beban/pengurang bernilai negatif.
+// Format: [kode, nama, kelompok, saldo 2022, saldo 2023, arti singkat]
+const GRUP={"11":"Aset Lancar","12":"Aset Tidak Lancar","21":"Liabilitas Jangka Pendek","22":"Liabilitas Jangka Panjang","31":"Ekuitas","41":"Pendapatan","51":"Beban Pokok Penjualan","61":"Beban Operasi","71":"Pendapatan & Beban Lain","81":"Pajak Penghasilan"};
+const AKUN=[
+["1101","Kas dan setara kas","11",27900,30500,"Uang tunai dan simpanan bank yang siap dipakai kapan saja."],
+["1102","Piutang usaha","11",8300,8600,"Tagihan ke pelanggan yang belum dibayar."],
+["1103","Persediaan","11",12900,12300,"Bahan baku dan barang jadi yang belum terjual."],
+["1104","Aset lancar lainnya","11",3100,3300,"Aset lain yang akan jadi kas dalam setahun."],
+["1201","Aset tetap, neto","12",40100,41600,"Pabrik, mesin, tanah, dan bangunan (setelah penyusutan)."],
+["1202","Goodwill dan aset tak berwujud","12",10300,10300,"Nilai merek dan hasil akuisisi perusahaan lain."],
+["1203","Investasi pada entitas asosiasi","12",5000,5200,"Kepemilikan saham di perusahaan lain."],
+["1204","Aset tidak lancar lainnya","12",3300,3500,"Aset jangka panjang lain."],
+["2101","Utang usaha","21",8900,8400,"Kewajiban membayar pemasok dalam waktu dekat."],
+["2102","Utang bank jangka pendek","21",4800,4200,"Pinjaman bank yang jatuh tempo dalam setahun."],
+["2103","Beban akrual dan utang lain","21",7300,7900,"Biaya yang sudah terjadi tetapi belum dibayar."],
+["2104","Utang pajak","21",1300,1100,"Pajak yang belum disetor."],
+["2105","Utang jangka panjang jatuh tempo","21",3100,3800,"Bagian utang panjang yang jatuh tempo tahun depan."],
+["2201","Utang bank jangka panjang","22",18200,17900,"Pinjaman bank dengan tenor lebih dari setahun."],
+["2202","Liabilitas imbalan kerja","22",4100,4400,"Kewajiban pesangon dan pensiun karyawan."],
+["2203","Liabilitas pajak tangguhan","22",2500,2700,"Pajak yang baru dibayar di masa depan."],
+["3101","Modal saham","31",878,878,"Modal yang disetor pemegang saham."],
+["3102","Tambahan modal disetor","31",1300,1300,"Selisih harga saham dengan nilai nominalnya."],
+["3103","Komponen ekuitas lainnya","31",1000,1100,"Selisih kurs, selisih transaksi, dan komponen lain."],
+["3104","Saldo laba","31",30322,33522,"Laba yang ditahan di perusahaan."],
+["3105","Kepentingan nonpengendali","31",27200,28100,"Bagian pemegang saham minoritas di anak perusahaan."],
+["4101","Penjualan neto","41",110800,111700,"Total hasil jualan setelah dikurangi diskon dan retur."],
+["5101","Beban pokok penjualan","51",-76900,-75100,"Biaya langsung membuat barang yang terjual."],
+["6101","Beban penjualan dan distribusi","61",-13900,-14300,"Biaya pemasaran, iklan, dan pengiriman."],
+["6102","Beban umum dan administrasi","61",-8800,-9000,"Gaji kantor, sewa, dan biaya operasional lain."],
+["7101","Pendapatan keuangan","71",900,1200,"Bunga dari simpanan dan investasi."],
+["7102","Beban keuangan","71",-2000,-2200,"Bunga atas utang."],
+["7103","Bagian laba entitas asosiasi","71",700,800,"Jatah laba dari perusahaan yang sahamnya dimiliki."],
+["7104","Pendapatan (beban) lain-lain, neto","71",400,500,"Untung rugi di luar kegiatan utama."],
+["8101","Beban pajak penghasilan","81",-2800,-3100,"Pajak atas laba tahun berjalan."]
+];
